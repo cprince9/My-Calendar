@@ -2,8 +2,7 @@
 
 ## 🚀 Live Demo
 
-👉 https://your-project.vercel.app
-*(Add your deployed Vercel link here)*
+👉 https://my-calendar-blue-three.vercel.app/
 
 ---
 
