@@ -1,70 +1,228 @@
-# Getting Started with Create React App
+# 📅 Interactive Wall Calendar (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🚀 Live Demo
 
-## Available Scripts
+👉 https://your-project.vercel.app
+*(Add your deployed Vercel link here)*
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📌 Project Overview
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project is a **modern, interactive wall calendar component** built using React, inspired by a real-world wall calendar design.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+It combines a **visually appealing layout (hero image + structured calendar)** with **interactive features like date range selection and notes**, making it both functional and user-friendly.
 
-### `npm test`
+The project demonstrates strong frontend engineering skills including **component architecture, state management, and responsive design**.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 📅 Wall Calendar Aesthetic
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Clean UI inspired by physical wall calendars
+* Dedicated **hero image section** (`CalendarHero.js`)
+* Balanced layout between calendar grid and notes panel
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+### 🎯 Date Range Selection
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* Select **start and end date** directly from calendar
+* Highlights:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+  * Start date
+  * End date
+  * Intermediate dates
+* Handled through centralized logic using a custom hook
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 📝 Notes System
 
-## Learn More
+* Add and manage notes through **SidePanel & SavedNotes components**
+* Organized UI for better usability
+* Notes persist across sessions
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 💾 Persistent Data (localStorage)
 
-### Code Splitting
+* Stores:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+  * Selected date range
+  * Notes
+* Ensures data remains after refresh
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 📱 Fully Responsive Design
 
-### Making a Progressive Web App
+* Desktop → structured multi-section layout
+* Mobile → stacked layout for better usability
+* Smooth interaction across devices
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🧠 Architecture & Code Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+This project follows a **modular and scalable architecture**:
 
-### Deployment
+### 🔹 Components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* `CalendarGrid.js` → Handles calendar rendering
+* `CalendarHero.js` → Displays hero image and month info
+* `SidePanel.js` → Input and interaction area
+* `SavedNotes.js` → Displays stored notes
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 🔹 Custom Hook
+
+* `useCalendarApp.js`
+
+  * Centralized state management
+  * Handles selection logic and notes
+  * Keeps components clean and reusable
+
+---
+
+### 🔹 Utilities
+
+* `dateUtils.js` → Date calculations and helpers
+
+---
+
+### 🔹 Constants
+
+* `calendarData.js` → Static data and configuration
+
+---
+
+### 🔹 Styling
+
+* `calendarStyles.js` → Centralized styling
+
+---
+
+## 📂 Project Structure
+
+```bash id="bsl42k"
+src/
+ ├── components/
+ │    ├── CalendarGrid.js
+ │    ├── CalendarHero.js
+ │    ├── SavedNotes.js
+ │    ├── SidePanel.js
+ │
+ ├── constants/
+ │    └── calendarData.js
+ │
+ ├── hooks/
+ │    └── useCalendarApp.js
+ │
+ ├── styles/
+ │    └── calendarStyles.js
+ │
+ ├── utils/
+ │    └── dateUtils.js
+ │
+ ├── App.js
+ ├── index.js
+ └── index.css
+```
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js
+* **State Management:** React Hooks
+* **Styling:** Custom CSS / JS styles
+* **Storage:** localStorage
+* **Deployment:** Vercel
+
+---
+
+## ⚙️ How to Run Locally
+
+### 1️⃣ Clone the repository
+
+```bash id="wbnntb"
+git clone https://github.com/cprince9/My-Calendar.git
+```
+
+### 2️⃣ Navigate to project folder
+
+```bash id="pgxf6i"
+cd My-Calendar
+```
+
+### 3️⃣ Install dependencies
+
+```bash id="h75vca"
+npm install
+```
+
+### 4️⃣ Start development server
+
+```bash id="n1u8sp"
+npm start
+```
+
+👉 Open:
+http://localhost:3000
+
+---
+
+## 🏗️ Build for Production
+
+```bash id="t9zv6x"
+npm run build
+```
+
+---
+
+## 🎥 Demo Video
+
+👉 Add your video link here (Loom / YouTube)
+
+**Suggested Demo Flow:**
+
+* Select a date range
+* Add notes
+* Refresh page (show persistence)
+* Show responsive design (mobile view)
+
+---
+
+## 🎯 Why This Project is Strong
+
+* Demonstrates **clean architecture (components + hooks + utils)**
+* Implements **interactive UI with real-world use case**
+* Focuses on **user experience and usability**
+* Uses **persistent storage without backend**
+* Fully responsive and production-ready
+
+---
+
+## 🚀 Future Improvements
+
+* 🌙 Dark mode
+* 📅 Month navigation
+* 📌 Notes per individual date
+* 🎉 Holiday highlighting
+* 🎥 Calendar flip animations
+
+---
+
+## 🙌 Acknowledgement
+
+Built as part of a **Frontend Engineering Challenge**, focusing on UI/UX, responsiveness, and interaction design.
+
+---
+
+## 📬 Contact
+
+Feel free to connect for feedback or collaboration!
