@@ -185,14 +185,9 @@ npm run build
 
 ## 🎥 Demo Video
 
-👉 Add your video link here (Loom / YouTube)
+👉 https://youtu.be/_gkjGq_AoRA
 
 **Suggested Demo Flow:**
-
-* Select a date range
-* Add notes
-* Refresh page (show persistence)
-* Show responsive design (mobile view)
 
 ---
 
